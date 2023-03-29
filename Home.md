@@ -1,3 +1,5 @@
 Welcome to the contribux wiki!
 
-(Ce concept existe réellement ! [Contribulle](https://contribulle.org) 
+Très heureuse d'voir conçu cette application ! (n'est pas en ligne actuellement) 
+
+ce concept existe réellement !!! >  [Contribulle](https://contribulle.org) 
